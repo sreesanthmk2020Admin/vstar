@@ -1,3 +1,6 @@
+https://lnkd.in/p/grdrg4i2
+
+
 baseline
 scope drift
 requirement volatality
